@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ivory",
+    "title": "Ivory stock",
+    "order": {
+      "reference": "PO-1042",
+      "product": "Ivory uncoated 120 gsm",
+      "ordered": 20,
+      "per_box": 500
+    },
+    "docket": {
+      "reference": "DN-8421",
+      "boxes": 20
+    },
+    "receiving": {
+      "counted": 18,
+      "notes": "2 cartons damaged."
+    }
+  },
+  {
+    "id": "split",
+    "title": "Split shipment",
+    "order": {
+      "reference": "PO-1043",
+      "product": "Silk coated 170 gsm",
+      "ordered": 24,
+      "per_box": 250
+    },
+    "docket": {
+      "reference": "DN-8422",
+      "boxes": 16
+    },
+    "receiving": {
+      "counted": 16,
+      "notes": "No visible damage."
+    }
+  },
+  {
+    "id": "unclear",
+    "title": "Unclear note",
+    "order": {
+      "reference": "PO-1044",
+      "product": "Grey board 350 gsm",
+      "ordered": 12,
+      "per_box": 100
+    },
+    "docket": {
+      "reference": "DN-8423",
+      "boxes": 12
+    },
+    "receiving": {
+      "counted": 11,
+      "notes": "Wet corner. Count uncertain."
+    }
+  },
+  {
+    "id": "wet",
+    "title": "Wet cartons",
+    "order": {
+      "reference": "PO-1045",
+      "product": "Offset white 90 gsm",
+      "ordered": 16,
+      "per_box": 500
+    },
+    "docket": {
+      "reference": "DN-8424",
+      "boxes": 16
+    },
+    "receiving": {
+      "counted": 16,
+      "notes": "3 wet cartons."
+    }
+  },
+  {
+    "id": "clean",
+    "title": "Clean load",
+    "order": {
+      "reference": "PO-1046",
+      "product": "Gloss finish 150 gsm",
+      "ordered": 14,
+      "per_box": 250
+    },
+    "docket": {
+      "reference": "DN-8425",
+      "boxes": 14
+    },
+    "receiving": {
+      "counted": 14,
+      "notes": "Cartons intact."
+    }
+  }
+]

@@ -1,0 +1,59 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.078
+A print shop ordered 24 cartons. Should it report eight missing?
+
+00:00:06.078 --> 00:00:13.125
+The docket lists 16 cartons for this load. The receiver counted all 16.
+
+00:00:13.125 --> 00:00:18.906
+Eight are still on order. Docknote holds the supplier draft.
+
+00:00:18.906 --> 00:00:26.015
+On the ivory stock load, 18 arrived. Two of those cartons are damaged.
+
+00:00:26.015 --> 00:00:32.344
+The agent finds two missing and two damaged. It keeps the counts separate.
+
+00:00:32.344 --> 00:00:38.140
+Each quantity links back to the order, the dispatch docket or the receiving log.
+
+00:00:38.140 --> 00:00:47.281
+MiniLM ranks procedures and a follow-up question. Code checks the counts.
+
+00:00:47.281 --> 00:00:54.687
+A person reviews the note. Approval enables local copying and sends nothing.
+
+00:00:54.687 --> 00:01:01.453
+What if the receiver cannot tell how many cartons got wet?
+
+00:01:01.453 --> 00:01:07.765
+The agent requests a recount and withholds the draft. No damage figure is guessed.
+
+00:01:07.765 --> 00:01:14.437
+The receiver confirms one wet carton and records the new evidence.
+
+00:01:14.437 --> 00:01:20.547
+One missing, one wet. The model suggests checking if moisture reached the paper.
+
+00:01:20.547 --> 00:01:26.625
+Here is the local evaluation that exposed a problem with split deliveries.
+
+00:01:26.625 --> 00:01:33.312
+Using the full order caused five errors. The docket rule fixed all five examples.
+
+00:01:33.312 --> 00:01:39.031
+Future AGI checked the decision and both counts on 32 labelled examples.
+
+00:01:39.031 --> 00:01:46.656
+This recorded trace covers a full review, including both procedure searches.
+
+00:01:46.656 --> 00:01:52.859
+Seven tool calls share one parent span. All inference and tracing stayed local.
+
+00:01:52.859 --> 00:02:00.906
+These are fictional cases. The scores do not predict performance on real deliveries.
+
+00:02:00.906 --> 00:02:06.960
+Track 01  ·  Python, MiniLM and Future AGI  ·  AI-assisted build
+

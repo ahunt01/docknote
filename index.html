@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f5f2e9" />
+    <title>Docknote — Receiving desk</title>
+    <link rel="stylesheet" href="dock.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/"><span class="brandmark">D·</span>docknote</a
+      ><span class="topcontext"
+        ><i class="live-dot"></i> PAPER RECEIVING <span class="sep">/</span> LOCAL WORKSPACE</span
+      ><a class="eval-link" href="/evaluation.html">Evaluation <span>↗</span></a>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">
+            <span class="serial">FIELDNOTE&nbsp; 004</span> &nbsp; GOODS IN · DUBLIN
+          </p>
+          <h1>Make every<br />delivery <em>add up.</em></h1>
+          <p class="dek">
+            A careful second look at the paper coming through the door. Every finding tied to the
+            order, docket or receiving notes.
+          </p>
+        </div>
+        <div
+          class="hero-art"
+          aria-label="Illustration of stacked paper cartons on a receiving pallet"
+        >
+          <div class="art-stamp">RECEIVING<br />DESK <b>01</b></div>
+          <div class="barcode" aria-hidden="true"></div>
+          <svg class="pallet" viewBox="0 0 400 248" role="img" aria-labelledby="artTitle">
+            <title id="artTitle">Opaque paper cartons stacked on a receiving pallet</title>
+            <g stroke-linejoin="round">
+              <path fill="#e4e4d7" d="M61 160L173 111 332 181 221 231Z" />
+              <path fill="#b4794f" d="M66 144v13l153 68v-13Z" />
+              <path fill="#955e38" d="M219 212v13l108-48v-13Z" />
+              <path fill="#d4a376" stroke="#a4724d" d="M66 144l106-48 155 68-108 48Z" />
+              <path
+                fill="#875739"
+                d="M78 153l48 21v6l-48-21zM145 183l58 25v6l-58-25zM232 209l34-15v6l-34 15zM280 187l34-15v6l-34 15z"
+              />
+            </g>
+            <defs>
+              <g id="carton" stroke-linejoin="round">
+                <path stroke="#899d8c" fill="#fffcf3" d="M0 0l46 20.5-46 20.5-46-20.5Z" />
+                <path stroke="#899d8c" fill="#e4e3d5" d="M0 41l-46-20.5v20L0 61Z" />
+                <path stroke="#829688" fill="#c3d1c4" d="M0 41l46-20.5v20L0 61Z" />
+                <path fill="#d8bfa2" d="M-27 12l7-3 46 20.5v6l-7 3v-6Z" />
+                <path fill="#fffdf7" d="M-39 28l17 7.5v9L-39 37z" />
+                <path stroke="#718679" d="M-37 31l11 5M-37 33l7 3" />
+              </g>
+            </defs>
+            <g id="cartonStack" aria-hidden="true"></g>
+            <circle cx="343" cy="43" r="33" fill="#e5eee2" />
+            <text
+              id="artCount"
+              x="343"
+              y="46"
+              text-anchor="middle"
+              font-size="11"
+              font-family="monospace"
+              fill="#294e49"
+            >
+              — CTN
+            </text></svg
+          ><span class="art-caption">FICTIONAL LOAD · LOCAL MINILM</span>
+        </div>
+      </section>
+      <section class="workspace">
+        <nav class="cases">
+          <div class="section-label">
+            <span>INBOUND CASES</span><span id="caseCount" class="mono">—</span>
+          </div>
+          <div id="caseList" class="case-list" aria-label="Choose a receiving case">
+            <div class="loading"><span class="spinner"></span> Reading today's docket…</div>
+          </div>
+          <div class="case-foot"><span class="live-dot"></span> Connected to local intake</div>
+        </nav>
+        <section class="review">
+          <div class="review-head">
+            <div>
+              <p class="eyebrow" id="caseKicker">RECEIVING REVIEW</p>
+              <h2 id="caseTitle">Choose an inbound case</h2>
+            </div>
+            <span class="status-pill" id="caseStatus">WAITING</span>
+          </div>
+          <div id="docs" class="documents" hidden>
+            <article class="document order">
+              <div class="doc-head">
+                <span>01 &nbsp; PURCHASE ORDER</span><span class="doc-fold">↗</span>
+              </div>
+              <p class="doc-ref" id="orderRef">—</p>
+              <p class="doc-product" id="orderProduct">—</p>
+              <div class="doc-total"><span>EXPECTED CARTONS</span><b id="orderQty">—</b></div>
+              <p class="doc-foot"><span>Sheets per carton</span><span id="perBox">—</span></p>
+            </article>
+            <article class="document docket">
+              <div class="doc-head">
+                <span>02 &nbsp; CARRIER DOCKET</span><span class="doc-fold">↗</span>
+              </div>
+              <p class="doc-ref" id="docketRef">—</p>
+              <div class="docket-visual">
+                <span class="docket-num" id="docketQty">—</span
+                ><span class="docket-label">CARTONS<br />DISPATCHED</span>
+              </div>
+              <p class="doc-foot"><span>Dispatch record</span><span>LOCAL RECORD</span></p>
+            </article>
+          </div>
+          <section id="emptyState" class="empty-state">
+            <div class="empty-icon">⇢</div>
+            <h3>Start with a delivery.</h3>
+            <p>Select an inbound case to compare its order, carrier docket and physical count.</p>
+          </section>
+          <div id="inspection" class="inspection" hidden>
+            <div class="inspection-copy">
+              <div>
+                <p class="eyebrow">03 &nbsp; RECEIVING CHECK</p>
+                <h3>What came off the lorry?</h3>
+              </div>
+              <span class="editable-tag"><i></i> EDITABLE EVIDENCE</span>
+            </div>
+            <div class="inputs">
+              <label class="field count-field"
+                ><span>Cartons physically counted (includes damaged)</span
+                ><span class="count-control"
+                  ><button
+                    id="minus"
+                    class="stepper"
+                    type="button"
+                    aria-label="Decrease carton count"
+                  >
+                    −</button
+                  ><input
+                    id="counted"
+                    type="number"
+                    min="0"
+                    step="1"
+                    aria-label="Physical carton count"
+                  /><button
+                    id="plus"
+                    class="stepper"
+                    type="button"
+                    aria-label="Increase carton count"
+                  >
+                    +
+                  </button></span
+                ></label
+              ><label class="field notes-field"
+                ><span>Condition notes</span
+                ><textarea
+                  id="notes"
+                  rows="2"
+                  placeholder="e.g. 2 cartons damaged. / No visible damage. Be specific."
+                ></textarea>
+              </label>
+            </div>
+            <div class="action-row">
+              <button id="run" class="primary" type="button">
+                <span>Review this delivery</span><span class="arrow">→</span></button
+              ><span class="run-hint">Checks your evidence against the paperwork</span>
+            </div>
+          </div>
+          <section id="finding" class="finding" hidden aria-live="polite">
+            <div class="finding-rule"></div>
+            <div class="finding-head">
+              <div>
+                <p class="eyebrow">REVIEW RESULT</p>
+                <h3 id="findingTitle">—</h3>
+              </div>
+              <span id="findingBadge" class="finding-badge">—</span>
+            </div>
+            <p id="findingReason" class="finding-reason"></p>
+            <p id="findingAction" class="finding-action" hidden></p>
+            <p id="findingFollowup" class="finding-followup" hidden></p>
+            <div id="citations" class="citations"></div>
+            <details class="trace">
+              <summary>
+                <span>Future AGI trace · How this was checked</span><span id="stepCount" class="mono"></span>
+              </summary>
+              <ol id="steps"></ol>
+            </details>
+            <div id="draftArea" class="draft-area" hidden>
+              <div class="doc-head">
+                <span>SUPPLIER NOTE · DRAFT</span><span class="doc-fold">LOCAL ONLY</span>
+              </div>
+              <blockquote id="draftText"></blockquote>
+              <div class="draft-actions">
+                <button id="approve" class="primary" type="button">
+                  <span>Approve this draft</span><span class="arrow">→</span></button
+                ><button id="copy" class="secondary" type="button" disabled>
+                  Copy approved note
+                </button>
+              </div>
+              <p class="draft-caption" id="draftCaption">
+                Review before approval. Nothing is sent from this desk.
+              </p>
+            </div>
+          </section>
+        </section>
+        <aside class="side-note">
+          <div class="note-card">
+            <div class="note-symbol">✳</div>
+            <p class="eyebrow">THE RECEIVING RULE</p>
+            <p class="note-quote">Count what’s here.<br /><em>Record what you see.</em></p>
+            <div class="note-line"></div>
+            <p class="note-small">
+              Local MiniLM reviews fictional loads. Record what you see, such as “2 cartons
+              damaged.”
+            </p>
+            <span class="note-index">DN—004 &nbsp; / &nbsp; FIELD GUIDE</span>
+          </div>
+          <div class="privacy">
+            <span class="privacy-lock">⌑</span
+            ><span>Local review desk<br /><b>No data saved in this browser</b></span>
+          </div>
+        </aside>
+      </section>
+      <footer>
+        <span><b>docknote</b> &nbsp; PAPER, ACCOUNTED FOR.</span
+        ><span
+          >Evidence first <span class="sep">·</span> Decisions stay yours
+          <span class="sep">·</span> Nothing sent</span
+        >
+      </footer>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="desk.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docknote · A receiving agent for print shops</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5ed;color:#163932;font:17px/1.5 "Segoe UI",sans-serif}
+main{max-width:1180px;padding:24px 40px 70px;margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-bottom:18px;border-bottom:1px solid #b8c8bb}
+nav,small,summary{font:600 13px/1.4 Consolas,monospace;letter-spacing:.045em;text-transform:uppercase}
+nav b{background:#1f5347;padding:7px 9px;border-radius:4px;color:white}
+h1,h2{font:normal clamp(40px,6vw,82px)/1.02 Georgia,serif;letter-spacing:-.05em;margin:28px 0 14px}
+h2{font-size:36px;letter-spacing:-.03em}
+i{color:#ad501f}a{color:inherit;text-underline-offset:4px}
+p{max-width:76ch;margin:8px 0 18px}
+video{width:100%;max-height:70vh;background:#163932;display:block;margin:18px 0 10px}
+button{border:1px solid #8baca2;background:#fcfbf4;color:#163932;border-radius:4px;padding:8px 10px;font:600 14px/1.3 "Segoe UI",sans-serif;cursor:pointer}
+button:hover,button:focus-visible{background:#1f5347;color:white}
+.jumps{display:flex;gap:7px;flex-wrap:wrap}
+details{margin:16px 0;padding:14px 0;border-block:1px solid #b8c8bb}
+summary{cursor:pointer}
+section{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+section img{width:100%;border:1px solid #b8c8bb;display:block;margin-top:8px}
+aside{background:#e2ebdf;padding:20px 24px;margin-top:24px}
+@media(max-width:720px){main{padding:16px}section{grid-template-columns:1fr}nav,small{font-size:11px}body{font-size:16px}}
+</style></head><body><main>
+<nav><b>Docknote</b><span>01 · Operations</span><a href="#evidence">Evidence ↓</a></nav>
+<h1>Was the load <i>short?</i></h1>
+<p>A print shop ordered 24 cartons. The carrier listed 16 on this delivery. Docknote checks what arrived, separates damaged stock and asks a person to review any supplier note.</p>
+<small>Recorded local run · 2 min 07 sec · Silent with on-screen captions</small>
+<video controls playsinline preload="metadata" aria-label="Docknote live demonstration" src="Docknote-demo.mp4"></video>
+<div class="jumps"><button data-t="0.265">Split delivery · 0:00</button><button data-t="18.906">Two issues · 0:18</button><button data-t="47.281">Approval · 0:47</button><button data-t="61.453">Recount · 1:01</button><button data-t="86.625">Scores · 1:26</button><button data-t="99.031">Trace · 1:39</button><a href="Docknote-demo.mp4" download>MP4</a></div>
+<details><summary>Read the transcript or jump to a step</summary><p><button data-t="0.265">0:00</button> A print shop ordered 24 cartons. Should it report eight missing?</p><p><button data-t="6.078">0:06</button> The docket lists 16 cartons for this load. The receiver counted all 16.</p><p><button data-t="13.125">0:13</button> Eight are still on order. Docknote holds the supplier draft.</p><p><button data-t="18.906">0:18</button> On the ivory stock load, 18 arrived. Two of those cartons are damaged.</p><p><button data-t="26.015">0:26</button> The agent finds two missing and two damaged. It keeps the counts separate.</p><p><button data-t="32.344">0:32</button> Each quantity links back to the order, the dispatch docket or the receiving log.</p><p><button data-t="38.14">0:38</button> MiniLM ranks procedures and a follow-up question. Code checks the counts.</p><p><button data-t="47.281">0:47</button> A person reviews the note. Approval enables local copying and sends nothing.</p><p><button data-t="54.687">0:54</button> What if the receiver cannot tell how many cartons got wet?</p><p><button data-t="61.453">1:01</button> The agent requests a recount and withholds the draft. No damage figure is guessed.</p><p><button data-t="67.765">1:07</button> The receiver confirms one wet carton and records the new evidence.</p><p><button data-t="74.437">1:14</button> One missing, one wet. The model suggests checking if moisture reached the paper.</p><p><button data-t="80.547">1:20</button> Here is the local evaluation that exposed a problem with split deliveries.</p><p><button data-t="86.625">1:26</button> Using the full order caused five errors. The docket rule fixed all five examples.</p><p><button data-t="93.312">1:33</button> Future AGI checked the decision and both counts on 32 labelled examples.</p><p><button data-t="99.031">1:39</button> This recorded trace covers a full review, including both procedure searches.</p><p><button data-t="106.656">1:46</button> Seven tool calls share one parent span. All inference and tracing stayed local.</p><p><button data-t="112.859">1:52</button> These are fictional cases. The scores do not predict performance on real deliveries.</p><p><button data-t="120.906">2:00</button> Track 01  ·  Python, MiniLM and Future AGI  ·  AI-assisted build</p><a href="Docknote.vtt" download>Download captions</a></details>
+<div id="evidence"><h2>Five errors, one correction.</h2>
+<p>Checking shortages against the full order produced five errors on split shipments. Checking against the dispatch docket corrected those five. The test uses the same 32 fictional examples for both methods.</p></div>
+<section><a href="scores.png">Future AGI evaluation ↗<img alt="Order comparison matched 27 out of 32. Docket comparison matched 32 out of 32." src="scores.png"></a>
+<a href="trace.png">Trace of a complete review ↗<img alt="TraceAI recorded the seven tool calls for an 18-carton receipt." src="trace.png"></a></section>
+<aside><small>Scope and disclosure</small><p>MiniLM ranks procedures and possible inspection questions locally. Rules control every count. The prototype never sends a supplier message. The benchmark checks the two quantities and the decision on labelled development examples. It does not test performance in an operating warehouse.</p>
+OpenAI Codex assisted with design, software, examples, evaluation, documentation and recording.</aside>
+</main>
+<script>
+const video=document.querySelector('video');
+for(const button of document.querySelectorAll('button[data-t]')){
+  button.onclick=async()=>{
+    video.currentTime=Number(button.dataset.t);
+    video.scrollIntoView({block:'center'});
+    try{await video.play()}catch{video.focus()}
+  };
+}
+</script></body></html>

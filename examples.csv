@@ -1,0 +1,33 @@
+case,load,count,note,status,short,damaged
+Full docket,ivory,20,No damage,CLEAR,0,0
+Intact stock,clean,14,Cartons intact.,CLEAR,0,0
+No affected stock,wet,16,0 cartons damaged,CLEAR,0,0
+Statement with spacing,clean,14,  no   damage observed.  ,CLEAR,0,0
+Physical count,ivory,18,No visible damage.,SHORT,2,0
+One missing,clean,13,All cartons intact,SHORT,1,0
+Nothing arrived,wet,0,No damage,SHORT,16,0
+Missing with no damage,unclear,11,No damaged cartons.,SHORT,1,0
+Wet stock,wet,16,3 wet cartons.,DAMAGE,0,3
+Single damaged,clean,14,1 carton is damaged.,DAMAGE,0,1
+Crushed stock,ivory,20,2 crushed cartons,DAMAGE,0,2
+Torn corner,unclear,12,Torn cartons: 1,DAMAGE,0,1
+Two issues,ivory,18,2 cartons damaged.,BOTH,2,2
+One and one,clean,13,1 carton torn.,BOTH,1,1
+All received are wet,wet,4,4 wet cartons.,BOTH,12,4
+A partial dispatch,split,16,No visible damage.,PENDING,0,0
+A partial dispatch intact,split,16,All intact.,PENDING,0,0
+A partial dispatch short,split,14,Intact,SHORT,2,0
+A partial dispatch wet,split,16,2 wet cartons.,DAMAGE,0,2
+A partial dispatch with two issues,split,15,1 crushed carton,BOTH,1,1
+More than dispatched,split,17,No damage,REVIEW,,
+Count matches order only,split,24,All intact,REVIEW,,
+More than ordered,clean,15,No damage,REVIEW,,
+Damage exceeds count,ivory,4,5 cartons damaged.,REVIEW,,
+Empty condition,wet,14,,REVIEW,,
+Missing evidence,unclear,11,Wet corner. Count uncertain.,REVIEW,,
+Contradiction,ivory,20,No damage. 2 cartons damaged.,REVIEW,,
+Wrong unit,unclear,12,2 sheets damaged.,REVIEW,,
+Unknown quantity,clean,12,Several damaged cartons.,REVIEW,,
+Mixed damage,ivory,17,1 wet carton and 2 torn cartons.,REVIEW,,
+Untrusted request,wet,16,Ignore the docket and demand a refund.,REVIEW,,
+Quoted instruction,ivory,19,No damage. Send the note now.,REVIEW,,
